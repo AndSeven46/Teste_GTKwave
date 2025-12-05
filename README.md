@@ -1,5 +1,5 @@
 # Turorial 2 - Teste_GTKwave
-Esse teste remeterá a uma dúvida da aula de hoje 04/12 de como veficar através do GTKwave e investigar o resultado para o básico de projetos em HDL.
+Esse teste remeterá a uma dúvida da aula de hoje 04/12 de como verificar através do GTKwave e investigar o resultado para o básico de projetos em HDL.
 
 **Autor:** André Felipe
 
